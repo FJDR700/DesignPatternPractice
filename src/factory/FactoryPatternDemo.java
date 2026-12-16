@@ -7,16 +7,11 @@ public class FactoryPatternDemo {
     static void main(String[] args) {
 
         ShapeFactory shapeFactory = new ShapeFactory();
+        String[] shapes = {"CIRCLE", "RECTANGLE", "SQUARE", "TRIANGLE"};
 
-        Shape shape1 = shapeFactory.getShape("CIRCLE");
-        Shape shape2 = shapeFactory.getShape("RECTANGLE");
-        Shape shape3 = shapeFactory.getShape("SQUARE");
-        Shape shape4 = shapeFactory.getShape("TRIANGLE");
-
-        shape1.draw();
-        shape2.draw();
-        shape3.draw();
-        shape4.draw();
-
+        for (String s : shapes) {
+            Shape shape = shapeFactory.getShape(s);
+            shape.draw();
+        }
     }
 }
