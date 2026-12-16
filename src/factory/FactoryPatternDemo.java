@@ -10,11 +10,11 @@ public class FactoryPatternDemo {
     static void main(String[] args) {
 
         ShapeFactory shapeFactory = new ShapeFactory();
-        String[] script = {"CIRCLE", "RECTANGLE", "SQUARE", "TRIANGLE"};
+        String[] blueprints = {"CIRCLE", "RECTANGLE", "SQUARE", "TRIANGLE"};
         List<Shape> shapes = new ArrayList<>();
 
-        for (String s : script) {
-            shapes.add(shapeFactory.getShape(s));
+        for (String blueprint : blueprints) {
+            shapes.add(shapeFactory.getShape(blueprint));
         }
 
         for (Shape shape : shapes) {
