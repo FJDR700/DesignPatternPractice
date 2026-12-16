@@ -1,9 +1,7 @@
 package factory;
 
 import factory.shapes.Shape;
-
-import java.util.ArrayList;
-import java.util.List;
+import java.util.*;
 
 
 public class FactoryPatternDemo {
